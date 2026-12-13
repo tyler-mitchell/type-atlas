@@ -74,7 +74,7 @@ export const createSemble = (): Semble => {
   });
   const transport = new StdioClientTransport({
     command: "uvx",
-    args: ["--from", "semble[mcp]==0.5.2", "semble"],
+    args: ["--from", "semble[mcp]==0.9.1", "semble"],
     env: {
       ...getDefaultEnvironment(),
       ...Object.fromEntries(
